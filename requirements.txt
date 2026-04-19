@@ -1,0 +1,7 @@
+gradio
+tensorflow-cpu
+opencv-python-headless
+numpy
+pillow
+scikit-learn
+matplotlib
